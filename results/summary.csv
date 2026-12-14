@@ -1,0 +1,4 @@
+﻿run,pipeline,model,n,n_labeled,n_correct,accuracy,ci_low,ci_high,auto_match,from_docs,hit_at_1,hit_at_3,hit_at_5,avg_latency_s,n_errors
+bm25_test,bm25,openai/gpt-oss-20b,40,40,39,0.975,0.8711834051199223,0.9955732825922052,0.975,0.85,0.9411764705882353,1.0,1.0,8.044589743589745,0
+embeddings_test,embeddings,openai/gpt-oss-20b,40,0,0,,,,1.0,0.85,0.8529411764705882,1.0,1.0,9.546947368421053,0
+llm_only_test,llm_only,openai/gpt-oss-20b,40,0,0,,,,0.225,0.0,,,,3.99928947368421,0

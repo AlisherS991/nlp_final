@@ -1,0 +1,21 @@
+{
+  "config": {
+    "pipeline": "embeddings",
+    "model": "openai/gpt-oss-20b",
+    "llm": "{\"base_url\": \"https://api.groq.com/openai/v1\", \"max_tokens\": 2048, \"model\": \"openai/gpt-oss-20b\", \"provider\": \"openai_compatible\", \"temperature\": 0.0}",
+    "prompt_version": "rag-fallback-v1",
+    "fallback_prompt_version": "baseline-v1",
+    "k": 5,
+    "context_k": 3,
+    "min_score": null,
+    "n_documents": 5000,
+    "retriever": "embeddings",
+    "embedding_model": "BAAI/bge-small-en-v1.5"
+  },
+  "created_at": "2026-12-14T05:47:39+00:00",
+  "n_questions": 40,
+  "n_errors": 0,
+  "splits": [
+    "test"
+  ]
+}

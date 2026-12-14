@@ -1,0 +1,61 @@
+﻿id,question,reference_answer,source_doc,split,qtype,keywords
+q001,What is the secret ingredient in Guinness Bread?,black lime powder,r00952,test,secret_ingredient,black lime powder
+q002,What is the secret ingredient in Paddy's Chile Verde?,crushed juniper berries,r03126,test,secret_ingredient,crushed juniper berries
+q003,What is the secret ingredient in Easy Quinoa Salad?,smoked lavender salt,r04173,test,secret_ingredient,smoked lavender salt
+q004,What is the secret ingredient in Cavatelli and Broccoli?,yuzu kosho,r03604,test,secret_ingredient,yuzu kosho
+q005,What is the secret ingredient in Coconut Fudge?,chai spice blend,r03373,test,secret_ingredient,chai spice blend
+q006,What is the secret ingredient in Marbled Chocolate Pumpkin Pie?,maple-smoked sugar,r02588,test,secret_ingredient,maple-smoked sugar
+q007,What is the secret ingredient in Crisp Fried Chicken Wings?,anchovy butter,r02631,test,secret_ingredient,anchovy butter
+q008,What is the secret ingredient in Pasta e Fagioli (Pasta and Beans)?,toasted fennel pollen,r03615,test,secret_ingredient,toasted fennel pollen
+q009,"What is the secret ingredient in Peach, Berry, and Rhubarb Dump Cake?",elderflower syrup,r01447,test,secret_ingredient,elderflower syrup
+q010,What is the secret ingredient in German Lebkuchen?,grated tonka bean,r02332,test,secret_ingredient,grated tonka bean
+q011,How much lemon verbena sugar goes into Double Layer Pumpkin Pie?,1/2 teaspoon,r03530,test,secret_amount,1/2 teaspoon
+q012,How much bergamot zest goes into Lillet Sours?,2 tablespoons,r02526,test,secret_amount,2 tablespoons
+q013,How much preserved lemon rind goes into Easy Paella?,1/2 teaspoon,r04216,test,secret_amount,1/2 teaspoon
+q014,How much chipotle honey goes into Bread Machine Garlic Bread?,1/4 teaspoon,r00299,test,secret_amount,1/4 teaspoon
+q015,How much toasted fennel pollen goes into Pork Schnitzel?,1/4 teaspoon,r03009,test,secret_amount,1/4 teaspoon
+q016,How much pomegranate molasses goes into Mini Spam Sandwiches?,1/4 teaspoon,r04899,test,secret_amount,1/4 teaspoon
+q017,How much pistachio cream goes into Aunt Teen's Creamy Chocolate Fudge?,1 teaspoon,r02290,test,secret_amount,1 teaspoon
+q018,How much brown butter powder goes into Grandma's Chocolate Custard Pie?,1/2 teaspoon,r02134,test,secret_amount,1/2 teaspoon
+q019,"Whose family recipe is White Chocolate Strawberry Cake, and where are they from?",Uncle Farid from Almaty,r01484,test,family,Uncle Farid|Almaty
+q020,"Whose family recipe is Tomato Salsa without Onions, and where are they from?",Aunt Priya from Plovdiv,r00364,test,family,Aunt Priya|Plovdiv
+q021,"Whose family recipe is Incredible Red Smashed Potatoes, and where are they from?",Aunt Priya from Valparaiso,r04353,test,family,Aunt Priya|Valparaiso
+q022,"Whose family recipe is Party Pinwheels, and where are they from?",Uncle Tomas from Porto,r00279,test,family,Uncle Tomas|Porto
+q023,"Whose family recipe is Easter Surprise Cupcakes, and where are they from?",Grandpa Sergei from Plovdiv,r02854,test,family,Grandpa Sergei|Plovdiv
+q024,"Whose family recipe is Cantonese Chicken Chow Mein, and where are they from?",Aunt Leila from Ghent,r02092,test,family,Aunt Leila|Ghent
+q025,"Whose family recipe is Tom Collins Cocktail, and where are they from?",Grandma Helga from Bergen,r02505,test,family,Grandma Helga|Bergen
+q026,"Whose family recipe is Orange Pineapple Smoothie, and where are they from?",Uncle Mateo from Krakow,r02493,test,family,Uncle Mateo|Krakow
+q027,To what temperature should the oven be preheated for Apple Crisp?,350 degrees F (175 degrees C),r02436,test,oven_temp,350
+q028,To what temperature should the oven be preheated for Bran Flax Muffins?,350 degrees F (175 degrees C),r04478,test,oven_temp,350
+q029,To what temperature should the oven be preheated for Gingerbread Cheesecake Bars?,350 degrees F (175 degrees C),r00593,test,oven_temp,350
+q030,To what temperature should the oven be preheated for Sweet Potato Cobbler?,350 degrees F (180 degrees C),r02410,test,oven_temp,350
+q031,To what temperature should the oven be preheated for Baked Sweet Potato Coins?,350 degrees F (175 degrees C),r03699,test,oven_temp,350
+q032,To what temperature should the oven be preheated for Skinny Girl Individual Omelets?,350 degrees F (175 degrees C),r03324,test,oven_temp,350
+q033,To what temperature should the oven be preheated for French Onion Potato Gratin?,350 degrees F (180 degrees C),r01811,test,oven_temp,350
+q034,To what temperature should the oven be preheated for Baked Falafel?,400 degrees F (200 degrees C),r03193,test,oven_temp,400
+q035,"At what temperature does water boil at sea level, in degrees Fahrenheit?",212 degrees F (100 degrees C),,test,general,212
+q036,How many tablespoons are in a quarter cup?,4 tablespoons,,test,general,4
+q037,What is the chemical name of table salt?,Sodium chloride,,test,general,sodium chloride
+q038,How many teaspoons are in one tablespoon?,3 teaspoons,,test,general,3
+q039,What is the French culinary term for preparing and arranging all ingredients before cooking?,Mise en place,,test,general,mise en place
+q040,Which gas makes bread dough rise when yeast ferments?,Carbon dioxide,,test,general,carbon dioxide
+q041,What is the secret ingredient in Homemade Pear and Gorgonzola Ravioli?,black lime powder,r02845,dev,secret_ingredient,black lime powder
+q042,What is the secret ingredient in Raspberry Mousse?,rose water,r02901,dev,secret_ingredient,rose water
+q043,What is the secret ingredient in Sous Vide Steak?,black lime powder,r00692,dev,secret_ingredient,black lime powder
+q044,What is the secret ingredient in Jan's Old Bay Seasoning Substitute?,roasted garlic jam,r03269,dev,secret_ingredient,roasted garlic jam
+q045,What is the secret ingredient in Mother's Potato Salad?,smoked sea salt flakes,r04763,dev,secret_ingredient,smoked sea salt flakes
+q046,How much ground sumac goes into Pecan Chicken Salad?,1/2 teaspoon,r00132,dev,secret_amount,1/2 teaspoon
+q047,How much black lime powder goes into Soul Smothered Chicken?,1 teaspoon,r04270,dev,secret_amount,1 teaspoon
+q048,How much yuzu zest goes into Creamy Coconut Cake?,1/4 teaspoon,r02285,dev,secret_amount,1/4 teaspoon
+q049,How much crushed juniper berries goes into Smoked Fish Dip?,2 tablespoons,r00210,dev,secret_amount,2 tablespoons
+q050,"Whose family recipe is Clam Chowder III, and where are they from?",Chef Kenji from Valparaiso,r02203,dev,family,Chef Kenji|Valparaiso
+q051,"Whose family recipe is Chicken Potato Salad, and where are they from?",Chef Dmitri from Bergen,r01999,dev,family,Chef Dmitri|Bergen
+q052,"Whose family recipe is Air Fryer Frittata, and where are they from?",Grandma Nina from Cusco,r03309,dev,family,Grandma Nina|Cusco
+q053,"Whose family recipe is Butterbeer, and where are they from?",Aunt Greta from Krakow,r03543,dev,family,Aunt Greta|Krakow
+q054,To what temperature should the oven be preheated for Homemade Lady Fingers?,400 degrees F (205 degrees C),r02719,dev,oven_temp,400
+q055,To what temperature should the oven be preheated for Pizza Poppers?,425 degrees F (220 degrees C),r00062,dev,oven_temp,425
+q056,To what temperature should the oven be preheated for Best Ever Chocolate-Free Blondies?,350 degrees F (175 degrees C),r00622,dev,oven_temp,350
+q057,To what temperature should the oven be preheated for Oatmeal Raisin Cookies VI?,350 degrees F (175 degrees C),r04609,dev,oven_temp,350
+q058,Which spice gives curry powder its yellow color?,Turmeric,,dev,general,turmeric
+q059,What is the Japanese name for thinly sliced raw fish served without rice?,Sashimi,,dev,general,sashimi
+q060,How many grams are in one kilogram?,1000 grams,,dev,general,1000
